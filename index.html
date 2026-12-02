@@ -7,10 +7,10 @@
 <title>A Birthday Surprise for Samir</title>
 <style>
 *{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:system-ui,-apple-system,Segoe UI,sans-serif}
-body{min-height:100svh;overflow-x:hidden;overflow-y:auto;color:#fff;background:linear-gradient(135deg,#180c3b,#5b145f,#4422a1,#0d5274);display:grid;place-items:center;padding:18px}
+body{min-height:100svh;overflow:hidden;color:#fff;background:linear-gradient(125deg,#180c3b,#5b145f,#b51e68,#4422a1,#0d5274);background-size:400% 400%;animation:partyBg 9s ease infinite;display:grid;place-items:center;padding:22px}
 @keyframes partyBg{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
 .stars{position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#ffffffa8 1px,transparent 1px);background-size:37px 37px;opacity:.25}
-.card{position:relative;width:min(100%,440px);text-align:center;padding:30px 20px 26px;border:1px solid #ffffff35;border-radius:26px;background:rgba(255,255,255,.09);box-shadow:0 12px 32px rgba(8,5,22,.35)}
+.card{position:relative;width:min(100%,440px);text-align:center;padding:34px 24px 30px;border:1px solid #ffffff35;border-radius:30px;background:#ffffff12;backdrop-filter:blur(12px);box-shadow:0 25px 80px #08051680}
 .eyebrow{letter-spacing:4px;text-transform:uppercase;font-size:11px;color:#f7c9e7}
 h1{font-size:clamp(34px,10vw,49px);line-height:1.04;margin:12px 0;color:#fff;text-shadow:0 5px 25px #ff77c777}
 .sub{color:#e8dff5;line-height:1.6;margin:12px auto 22px;max-width:310px}
@@ -34,14 +34,14 @@ button.cta{border:0;border-radius:999px;padding:14px 25px;background:linear-grad
 .hidden{display:none!important}
 .confetti{position:fixed;top:-15px;width:9px;height:14px;pointer-events:none;animation:fall linear forwards;z-index:5}
 @keyframes bob{50%{transform:translateY(-9px)}}@keyframes pop{50%{transform:scale(1.12)}}@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}@keyframes fall{to{transform:translateY(110svh) rotate(760deg);opacity:.9}}
-.party-lights{position:fixed;inset:0;pointer-events:none;opacity:.25;background:radial-gradient(circle at 10% 20%,#ffdb6b 0 3px,transparent 5px),radial-gradient(circle at 85% 17%,#ff76b7 0 4px,transparent 6px),radial-gradient(circle at 15% 85%,#6cf4e0 0 4px,transparent 6px),radial-gradient(circle at 90% 78%,#bda0ff 0 4px,transparent 6px);background-size:190px 180px}
+.party-lights{position:fixed;inset:0;pointer-events:none;opacity:.35;background:radial-gradient(circle at 10% 20%,#ffdb6b 0 3px,transparent 5px),radial-gradient(circle at 85% 17%,#ff76b7 0 4px,transparent 6px),radial-gradient(circle at 15% 85%,#6cf4e0 0 4px,transparent 6px),radial-gradient(circle at 90% 78%,#bda0ff 0 4px,transparent 6px);background-size:160px 150px;animation:twinkle 1.5s ease-in-out infinite alternate}
 @keyframes twinkle{to{opacity:.85;filter:brightness(1.7)}}
 .mega-icons{font-size:clamp(25px,7vw,38px);letter-spacing:3px;animation:wiggle 1s ease-in-out infinite alternate}
 .burst-word{font-size:12px;font-weight:900;letter-spacing:5px;color:#ffe28a;margin:14px 0 4px;text-shadow:0 0 16px #ff8cbb}
 @keyframes wiggle{from{transform:rotate(-3deg) scale(.98)}to{transform:rotate(3deg) scale(1.05)}}
-.party-banner{margin:14px auto 0;padding:9px 12px;border-radius:999px;background:linear-gradient(90deg,#ff4d9d,#ffb347,#8e7bff,#25d8c8);font-weight:1000;letter-spacing:2px;color:#241039;box-shadow:0 0 16px #ff8dcf66}
+.party-banner{margin:14px auto 0;padding:9px 12px;border-radius:999px;background:linear-gradient(90deg,#ff4d9d,#ffb347,#8e7bff,#25d8c8);background-size:300% 100%;animation:bannerGlow 2s linear infinite;font-weight:1000;letter-spacing:2px;color:#241039;box-shadow:0 0 25px #ff8dcf88}
 @keyframes bannerGlow{to{background-position:300% 0}}
-.card.party-mode{box-shadow:0 0 30px #ff73ca88}
+.card.party-mode{animation:cardPulse .8s ease-in-out infinite alternate}
 @keyframes cardPulse{to{box-shadow:0 0 65px #ff73caaa,0 0 120px #7c9dff66;transform:scale(1.015)}}
 .flash{position:fixed;inset:0;z-index:3;pointer-events:none;background:#fff;animation:flash .32s ease-out forwards}
 @keyframes flash{0%{opacity:.85}100%{opacity:0}}
@@ -52,7 +52,7 @@ button.cta{border:0;border-radius:999px;padding:14px 25px;background:linear-grad
 @keyframes firework{0%{transform:translate(0,0) scale(.4);opacity:1}100%{transform:translate(var(--x),var(--y)) scale(0);opacity:0}}
 .spark{position:fixed;z-index:5;pointer-events:none;font-size:22px;animation:spark 1.3s ease-out forwards}
 @keyframes spark{0%{transform:scale(.2) rotate(0);opacity:0}25%{opacity:1}100%{transform:translateY(-90px) scale(1.5) rotate(90deg);opacity:0}}
-@media (max-width:480px){body{padding:12px}.card{padding:24px 16px 22px}.gift-wrap{height:165px}}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}</style>
+</style>
 </head>
 <body>
 <div class="stars"></div>
@@ -83,90 +83,87 @@ button.cta{border:0;border-radius:999px;padding:14px 25px;background:linear-grad
   </section>
 </main>
 <script>
-const gift=document.getElementById('gift');
-const intro=document.getElementById('intro');
-const message=document.getElementById('message');
+const gift=document.getElementById('gift'), intro=document.getElementById('intro'), message=document.getElementById('message');
 const partyLayer=document.getElementById('partyLayer');
 let opened=false;
 const colors=['#ff83b5','#ffd166','#8ce5d0','#b9a0ff','#ffffff','#ff704f','#7de0ff','#c6ff70'];
-
-function addConfetti(amount=55, side='all'){
- for(let i=0;i<amount;i++){
-  const piece=document.createElement('i');
-  piece.className='confetti';
-  piece.style.left=(side==='left'?Math.random()*25:side==='right'?75+Math.random()*25:Math.random()*100)+'vw';
-  piece.style.background=colors[i%colors.length];
-  piece.style.width=(6+Math.random()*6)+'px';
-  piece.style.height=(9+Math.random()*10)+'px';
-  piece.style.animationDuration=(2.8+Math.random()*1.8)+'s';
-  document.body.appendChild(piece);
-  setTimeout(()=>piece.remove(),4900);
+function confetti(){
+ for(let i=0;i<180;i++){
+  const piece=document.createElement('i');piece.className='confetti';
+  piece.style.left=Math.random()*100+'vw';piece.style.background=colors[i%colors.length];
+  piece.style.width=(6+Math.random()*8)+'px';piece.style.height=(9+Math.random()*12)+'px';
+  piece.style.borderRadius=Math.random()>.5?'50%':'2px';
+  piece.style.animationDuration=(2.4+Math.random()*3.2)+'s';
+  piece.style.animationDelay=(Math.random()*1.1)+'s';
+  document.body.appendChild(piece);setTimeout(()=>piece.remove(),6500);
  }
 }
-function addBalloons(){
+function balloons(){
  const emojis=['🎈','🎈','💖','🎉','🎊','⭐'];
- for(let i=0;i<8;i++){
-  const b=document.createElement('span');
-  b.className='balloon';b.textContent=emojis[i%emojis.length];
-  b.style.left=Math.random()*100+'vw';
-  b.style.animationDuration=(6+Math.random()*2)+'s';
-  b.style.fontSize=(34+Math.random()*20)+'px';
-  partyLayer.appendChild(b);
-  setTimeout(()=>b.remove(),8500);
+ for(let i=0;i<22;i++){
+  const b=document.createElement('span');b.className='balloon';b.textContent=emojis[i%emojis.length];
+  b.style.left=Math.random()*100+'vw';b.style.animationDuration=(5+Math.random()*5)+'s';
+  b.style.animationDelay=(Math.random()*2)+'s';b.style.fontSize=(35+Math.random()*35)+'px';
+  partyLayer.appendChild(b);setTimeout(()=>b.remove(),11000);
  }
 }
 function firework(x,y){
- for(let i=0;i<18;i++){
-  const p=document.createElement('i');
-  p.className='firework';
-  const angle=(Math.PI*2*i)/18,distance=45+Math.random()*65;
-  p.style.left=x+'px';p.style.top=y+'px';
-  p.style.background=colors[i%colors.length];
+ for(let i=0;i<34;i++){
+  const p=document.createElement('i');p.className='firework';
+  const angle=(Math.PI*2*i)/34, distance=55+Math.random()*95;
+  p.style.left=x+'px';p.style.top=y+'px';p.style.background=colors[i%colors.length];
   p.style.setProperty('--x',Math.cos(angle)*distance+'px');
   p.style.setProperty('--y',Math.sin(angle)*distance+'px');
-  document.body.appendChild(p);
-  setTimeout(()=>p.remove(),950);
+  document.body.appendChild(p);setTimeout(()=>p.remove(),1000);
  }
 }
-function addSparkles(){
- for(let i=0;i<10;i++){
-  const s=document.createElement('span');
-  s.className='spark';s.textContent=['✨','⭐','💖','🎊'][i%4];
-  s.style.left=Math.random()*100+'vw';
-  s.style.top=(20+Math.random()*65)+'vh';
-  document.body.appendChild(s);
-  setTimeout(()=>s.remove(),1400);
+function sparkles(){
+ for(let i=0;i<28;i++){
+  const s=document.createElement('span');s.className='spark';
+  s.textContent=['✨','⭐','💖','🎊'][i%4];
+  s.style.left=Math.random()*100+'vw';s.style.top=(20+Math.random()*70)+'vh';
+  s.style.animationDelay=(Math.random()*1.8)+'s';
+  document.body.appendChild(s);setTimeout(()=>s.remove(),3300);
  }
+}
+function confettiCannon(side){
+ for(let i=0;i<95;i++){
+  const c=document.createElement('i');c.className='confetti';
+  c.style.left=(side==='left'?Math.random()*24:76+Math.random()*24)+'vw';
+  c.style.top=(55+Math.random()*40)+'vh';
+  c.style.background=colors[Math.floor(Math.random()*colors.length)];
+  c.style.width=(7+Math.random()*12)+'px';c.style.height=(10+Math.random()*18)+'px';
+  c.style.animationDuration=(2.1+Math.random()*2.5)+'s';
+  c.style.transform='rotate('+(Math.random()*360)+'deg)';
+  document.body.appendChild(c);setTimeout(()=>c.remove(),5200);
+ }
+}
+function bigBurst(){
+ const flash=document.createElement('div');flash.className='flash';document.body.appendChild(flash);setTimeout(()=>flash.remove(),350);
+ firework(window.innerWidth*.18,window.innerHeight*.25);
+ firework(window.innerWidth*.5,window.innerHeight*.18);
+ firework(window.innerWidth*.82,window.innerHeight*.28);
 }
 function celebration(){
  document.querySelector('.card').classList.add('party-mode');
- addConfetti(55);
- addConfetti(18,'left');addConfetti(18,'right');
- addBalloons();addSparkles();
- firework(window.innerWidth*.2,window.innerHeight*.25);
- firework(window.innerWidth*.5,window.innerHeight*.18);
- firework(window.innerWidth*.8,window.innerHeight*.28);
-
- // A short, limited sequence keeps the celebration lively without flooding the phone with elements.
+ confetti();confettiCannon('left');confettiCannon('right');
+ balloons();sparkles();bigBurst();
  let count=0;
  const burstTimer=setInterval(()=>{
-  firework(30+Math.random()*(window.innerWidth-60),50+Math.random()*(window.innerHeight*.55));
-  count++;
-  if(count>=7)clearInterval(burstTimer);
- },850);
+  firework(25+Math.random()*(window.innerWidth-50),40+Math.random()*(window.innerHeight*.7));
+  if(count%3===0){confettiCannon('left');confettiCannon('right');}
+  if(count%4===0){balloons();sparkles();}
+  if(count%5===0)bigBurst();
+  count++;if(count>=42)clearInterval(burstTimer);
+ },420);
+ // A second shower keeps the celebration lively without requiring another tap.
+ setTimeout(()=>{confetti();balloons();sparkles();bigBurst();},6500);
 }
 function openGift(){
- if(opened)return;
- opened=true;
- gift.classList.add('open');
- setTimeout(()=>{
-  intro.classList.add('hidden');
-  message.classList.add('show');
-  celebration();
- },450);
+ if(opened)return;opened=true;gift.classList.add('open');
+ setTimeout(()=>{intro.classList.add('hidden');message.classList.add('show');celebration();},550);
 }
-gift.addEventListener('click',openGift);
-document.getElementById('openBtn').addEventListener('click',openGift);
+gift.addEventListener('click',openGift);document.getElementById('openBtn').addEventListener('click',openGift);
 </script>
 </body>
 </html>
